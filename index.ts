@@ -1,1 +1,1 @@
-console.log("Hello from tester !!!!!")
+export * from './src';

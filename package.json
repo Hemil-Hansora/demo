@@ -1,0 +1,19 @@
+{
+  "name": "demo-order-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-throughput Order Processing and Discount Engine",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts",
+    "test": "node --experimental-strip-types --test tests/order.test.ts"
+  },
+  "keywords": [
+    "order-processing",
+    "ecommerce",
+    "discounts",
+    "inventory"
+  ],
+  "author": "",
+  "license": "MIT"
+}
